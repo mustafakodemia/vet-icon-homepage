@@ -3,8 +3,6 @@ import {
   ArrowLeft,
   ChevronLeft,
   ChevronRight,
-  Pause,
-  Play,
   Sparkles,
 } from 'lucide-react';
 import { HERO_SLIDES } from '../data/heroSlides';
@@ -15,7 +13,6 @@ const SWIPE_THRESHOLD_PX = 40;
 
 export function HeroSlider({ onNavigate }) {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [isUserPaused, setIsUserPaused] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
   const [scrollParallax, setScrollParallax] = useState(0);
@@ -74,7 +71,7 @@ export function HeroSlider({ onNavigate }) {
     setActiveIndex(index);
   }, []);
 
-  const isAutoplayActive = !isUserPaused && !isDragging && !prefersReducedMotion;
+  const isAutoplayActive = !isDragging && !prefersReducedMotion;
 
   // Automatic slide advancement
   useEffect(() => {
@@ -251,15 +248,6 @@ export function HeroSlider({ onNavigate }) {
                 onClick={goToNext}
               >
                 <ChevronLeft size={20} strokeWidth={2.3} />
-              </button>
-              <button
-                type="button"
-                className="hero-slider__arrow-btn hero-slider__pause-btn"
-                aria-label={isUserPaused ? 'تشغيل العرض التلقائي' : 'إيقاف العرض التلقائي'}
-                aria-pressed={isUserPaused}
-                onClick={() => setIsUserPaused((prev) => !prev)}
-              >
-                {isUserPaused ? <Play size={16} /> : <Pause size={16} />}
               </button>
             </div>
 

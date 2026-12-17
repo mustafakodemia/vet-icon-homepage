@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from 'react';
  * Falls back immediately to visible when `prefers-reduced-motion` is enabled.
  */
 export function useScrollReveal(options = {}) {
-  const { threshold = 0.12, rootMargin = '0px 0px -40px 0px' } = options;
+  const { threshold = 0.04, rootMargin = '40px 0px 40px 0px' } = options;
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
 

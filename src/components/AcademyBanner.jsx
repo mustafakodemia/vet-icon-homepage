@@ -1,62 +1,92 @@
 import React from 'react';
-import { ArrowLeft, GraduationCap } from 'lucide-react';
+import { ArrowLeft, BookOpen, GraduationCap, Stethoscope } from 'lucide-react';
 import academyBannerImg from '../assets/images/academy-banner.jpg';
 import { PLACEHOLDER_ROUTES } from '../data/navigation';
 import { Reveal } from './Reveal';
 import './AcademyBanner.css';
 
+const ACADEMY_PILLARS = [
+  {
+    id: 'vets',
+    icon: GraduationCap,
+    text: 'مسارات تعليمية منظمة للأطباء البيطريين وطلبة التخصص',
+  },
+  {
+    id: 'owners',
+    icon: BookOpen,
+    text: 'محتوى معرفي مبسّط لمربي الحيوانات الأليفة والثروة الحيوانية',
+  },
+  {
+    id: 'practical',
+    icon: Stethoscope,
+    text: 'تركيز على الجوانب العملية وأساسيات الوقاية والرعاية السليمة',
+  },
+];
+
 export function AcademyBanner({ onNavigate }) {
   return (
     <section
-      id="academy-banner"
+      id="academy"
       className="academy-banner"
       aria-labelledby="academy-banner-heading"
     >
-      <div className="container">
-        <Reveal variant="scale">
-          <div className="academy-banner__card">
-            <Reveal variant="start" delayMs={100} className="academy-banner__content">
-              <span className="academy-banner__eyebrow">
-                <GraduationCap size={17} aria-hidden="true" />
-                <span>الأكاديمية البيطرية</span>
-              </span>
+      <div className="container academy-banner__layout">
+        <Reveal variant="up" className="academy-banner__media-col">
+          <div className="academy-banner__frame">
+            <img
+              src={academyBannerImg}
+              alt="الأكاديمية البيطرية في فيت آيكون للتعليم والتطوير البيطري"
+              className="academy-banner__image"
+            />
+            <div className="academy-banner__floating-tag">
+              <GraduationCap size={18} strokeWidth={2.2} aria-hidden="true" />
+              <span>التعلم والتطوير البيطري</span>
+            </div>
+          </div>
+        </Reveal>
 
-              <h2 id="academy-banner-heading" className="academy-banner__title">
-                تعلّم مع الأكاديمية البيطرية
-              </h2>
+        <Reveal variant="up" delayMs={60} className="academy-banner__content">
+          <span className="academy-banner__eyebrow">
+            الأكاديمية البيطرية
+          </span>
 
-              <p className="academy-banner__description">
-                دورات تدريبية متخصصة ومحتوى تعليمي موجه للأطباء البيطريين والمهتمين بتطوير معارفهم في المجال البيطري.
-              </p>
+          <h2 id="academy-banner-heading" className="academy-banner__title">
+            تعلّم مع الأكاديمية البيطرية
+          </h2>
 
-              <div className="academy-banner__actions">
-                <a
-                  href={PLACEHOLDER_ROUTES.courses}
-                  className="btn btn--primary academy-banner__cta"
-                  onClick={(e) =>
-                    onNavigate(e, {
-                      label: 'الأكاديمية البيطرية — استكشف الدورات',
-                      href: PLACEHOLDER_ROUTES.courses,
-                      description:
-                        'صفحة الدورات والتسجيل في الأكاديمية غير متصلة بنظام تعليمي خلفي (LMS) حالياً.',
-                    })
-                  }
-                >
-                  <span>استكشف الدورات</span>
-                  <ArrowLeft size={18} aria-hidden="true" />
-                </a>
-              </div>
-            </Reveal>
+          <p className="academy-banner__description">
+            منصة معرفية متكاملة تقدّم دورات علمية وتطبيقية للأطباء البيطريين
+            ومربي الحيوانات لتعزيز المهارات العملية وفهم أساسيات الرعاية السليمة.
+          </p>
 
-            <Reveal variant="end" delayMs={160} className="academy-banner__media">
-              <img
-                src={academyBannerImg}
-                alt="محاضر بيطري يشرح مادة تعليمية لمتدربين في بيئة أكاديمية حديثة"
-                className="academy-banner__image"
-                loading="lazy"
-                decoding="async"
-              />
-            </Reveal>
+          <ul className="academy-banner__pillars">
+            {ACADEMY_PILLARS.map((pillar) => {
+              const Icon = pillar.icon;
+              return (
+                <li key={pillar.id} className="academy-banner__pillar">
+                  <span className="academy-banner__pillar-icon" aria-hidden="true">
+                    <Icon size={18} strokeWidth={2.1} />
+                  </span>
+                  <span className="academy-banner__pillar-text">{pillar.text}</span>
+                </li>
+              );
+            })}
+          </ul>
+
+          <div className="academy-banner__actions">
+            <a
+              href={PLACEHOLDER_ROUTES.courses}
+              className="btn btn--primary academy-banner__cta"
+              onClick={(e) =>
+                onNavigate(e, {
+                  label: 'الأكاديمية البيطرية',
+                  href: PLACEHOLDER_ROUTES.courses,
+                })
+              }
+            >
+              <span>استكشف الدورات</span>
+              <ArrowLeft size={18} strokeWidth={2.2} aria-hidden="true" />
+            </a>
           </div>
         </Reveal>
       </div>

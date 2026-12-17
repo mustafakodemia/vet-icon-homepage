@@ -70,7 +70,7 @@
   --header-height: 76px;
 
   /* Spacing */
-  --section-py: clamp(3rem, 5.5vw, 4.75rem);
+  --section-py: clamp(2.25rem, 5vw, 4.75rem);
 
   /* Radii */
   --radius-sm: 8px;

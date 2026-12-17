@@ -143,7 +143,7 @@
   }
 }
 
-.site-header__login-btn {
+.site-header__actions .site-header__login-btn {
   display: none;
   padding-inline: 1.1rem;
   min-height: 42px;
@@ -208,12 +208,34 @@
   width: 100%;
 }
 
+@media (max-width: 600px) {
+  .site-header__inner {
+    min-height: 64px;
+    gap: 0.5rem;
+  }
+
+  .site-header__brand svg {
+    max-height: 36px;
+    width: auto;
+  }
+
+  .site-header__actions {
+    gap: 0.4rem;
+  }
+
+  .site-header__icon-btn,
+  .site-header__menu-toggle {
+    width: 40px;
+    height: 40px;
+  }
+}
+
 @media (min-width: 1024px) {
   .site-header__nav {
     display: block;
   }
 
-  .site-header__login-btn {
+  .site-header__actions .site-header__login-btn {
     display: inline-flex;
   }
 

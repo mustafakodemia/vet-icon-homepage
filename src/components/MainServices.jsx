@@ -43,7 +43,7 @@ export function MainServices({ onNavigate }) {
               <Reveal
                 key={service.id}
                 variant="scale"
-                delayMs={index * 90}
+                delayMs={index * 45}
               >
                 <article
                   className={`service-card service-card--${service.colorTheme}`}

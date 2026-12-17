@@ -162,3 +162,20 @@
   box-shadow: none;
   transform: none;
 }
+
+@media (max-width: 640px) {
+  .product-card__body {
+    padding: 0.9rem;
+    gap: 0.4rem;
+  }
+
+  .product-card__title {
+    font-size: 0.9375rem;
+    min-height: 2.7em;
+  }
+
+  .product-card__add-btn {
+    min-height: 40px;
+    font-size: 0.8125rem;
+  }
+}

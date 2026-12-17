@@ -65,7 +65,7 @@ export function Footer({ onNavigate }) {
             </ul>
           </Reveal>
 
-          <Reveal variant="up" delayMs={240} className="site-footer__col">
+          <Reveal variant="up" delayMs={160} className="site-footer__col site-footer__col--notice">
             <h3 className="site-footer__heading">حالة الربط والتكامل</h3>
             <p className="site-footer__notice">
               روابط الصفحات الداخلية وحسابات التواصل الاجتماعي بانتظار تزويد الروابط الفعلية وربط واجهات البرمجة الخلفية (APIs) للمتجر والحجوزات.
