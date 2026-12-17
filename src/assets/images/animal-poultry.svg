@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="g-poultry" x1="0" y1="0" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="280" fill="url(#g-poultry)"/>
+  <circle cx="280" cy="70" r="88" fill="#BBF7D0" opacity="0.15"/>
+  <!-- Stylized Poultry Icon -->
+  <g transform="translate(102 48)">
+    <path d="M68 38C68 25 78 16 90 16C96 16 102 20 105 26C112 22 122 26 124 35C130 37 134 44 132 52C122 60 118 74 126 88C136 106 130 138 104 148C82 156 50 154 34 132C22 116 22 92 34 78C44 66 56 64 64 52C67 48 68 43 68 38Z" fill="#DCFCE7"/>
+    <path d="M126 48L144 54L126 62V48Z" fill="#FDE68A"/>
+    <circle cx="106" cy="46" r="5" fill="#0B4642"/>
+    <path d="M56 100C70 92 92 98 98 116C84 126 62 122 56 100Z" fill="#86EFAC"/>
+  </g>
+</svg>

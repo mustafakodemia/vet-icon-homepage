@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="g-dogs" x1="0" y1="0" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0B4642"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="280" fill="url(#g-dogs)"/>
+  <circle cx="290" cy="60" r="90" fill="#14B8A6" opacity="0.18"/>
+  <circle cx="70" cy="220" r="75" fill="#22C55E" opacity="0.14"/>
+  <!-- Stylized Friendly Dog Silhouette -->
+  <g transform="translate(105 48)">
+    <path d="M52 28C36 28 24 44 20 68C16 86 24 98 34 98C38 98 42 94 45 88V122C45 144 62 162 84 162C106 162 123 144 123 122V88C126 94 130 98 134 98C144 98 152 86 148 68C144 44 132 28 116 28C108 28 102 36 96 42C89 39 79 39 72 42C66 36 60 28 52 28Z" fill="#CCFBF1"/>
+    <circle cx="66" cy="84" r="7" fill="#0B4642"/>
+    <circle cx="102" cy="84" r="7" fill="#0B4642"/>
+    <ellipse cx="84" cy="108" rx="12" ry="9" fill="#0F766E"/>
+    <path d="M74 126C78 133 90 133 94 126" stroke="#0F766E" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

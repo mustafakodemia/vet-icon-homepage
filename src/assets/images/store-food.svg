@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg-food" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <linearGradient id="bag-teal" x1="140" y1="70" x2="290" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="url(#bg-food)"/>
+  <circle cx="385" cy="90" r="65" fill="#CCFBF1" opacity="0.7"/>
+  <circle cx="95" cy="285" r="52" fill="#BBF7D0" opacity="0.55"/>
+  <!-- Nutrition Bag -->
+  <path d="M155 88C155 78.059 163.059 70 173 70H267C276.941 70 285 78.059 285 88L296 254C296.7 264.6 288.3 274 277.6 274H162.4C151.7 274 143.3 264.6 144 254L155 88Z" fill="url(#bag-teal)"/>
+  <rect x="172" y="102" width="96" height="58" rx="12" fill="#FFFFFF" opacity="0.92"/>
+  <circle cx="220" cy="131" r="16" fill="#CCFBF1"/>
+  <path d="M214 131C214 127.686 216.686 125 220 125C223.314 125 226 127.686 226 131C226 134.314 223.314 137 220 137C216.686 137 214 134.314 214 131Z" fill="#0F766E"/>
+  <rect x="182" y="182" width="76" height="10" rx="5" fill="#99F6E4" opacity="0.6"/>
+  <rect x="194" y="202" width="52" height="8" rx="4" fill="#99F6E4" opacity="0.45"/>
+  <!-- Ceramic Pet Bowl -->
+  <path d="M255 268C255 256.954 263.954 248 275 248H365C376.046 248 385 256.954 385 268L376 292C373.4 299.2 366.6 304 359 304H281C273.4 304 266.6 299.2 264 292L255 268Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="4"/>
+  <ellipse cx="320" cy="252" rx="48" ry="12" fill="#16A34A" opacity="0.22"/>
+  <circle cx="305" cy="249" r="6" fill="#0F766E"/>
+  <circle cx="320" cy="245" r="7" fill="#16A34A"/>
+  <circle cx="335" cy="250" r="6" fill="#0D9488"/>
+  <circle cx="313" cy="255" r="5" fill="#14B8A6"/>
+  <circle cx="329" cy="255" r="5" fill="#0F766E"/>
+</svg>

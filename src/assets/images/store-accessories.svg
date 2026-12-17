@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" fill="none">
+  <defs>
+    <linearGradient id="bg-acc" x1="0" y1="0" x2="480" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#CCFBF1"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="url(#bg-acc)"/>
+  <circle cx="110" cy="95" r="60" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="385" cy="275" r="70" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Collar -->
+  <ellipse cx="205" cy="185" rx="92" ry="54" fill="#FFFFFF" stroke="#0F766E" stroke-width="14"/>
+  <ellipse cx="205" cy="185" rx="68" ry="34" fill="#F0FDFA"/>
+  <rect x="191" y="226" width="28" height="22" rx="6" fill="#16A34A"/>
+  <circle cx="205" cy="258" r="14" fill="#14B8A6" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Grooming Brush -->
+  <g transform="translate(278 96) rotate(24)">
+    <rect x="0" y="0" width="64" height="86" rx="28" fill="#0D9488"/>
+    <rect x="12" y="14" width="40" height="58" rx="18" fill="#F0FDFA"/>
+    <rect x="23" y="84" width="18" height="54" rx="9" fill="#0F766E"/>
+    <circle cx="25" cy="30" r="3" fill="#0F766E"/>
+    <circle cx="39" cy="30" r="3" fill="#0F766E"/>
+    <circle cx="25" cy="44" r="3" fill="#0F766E"/>
+    <circle cx="39" cy="44" r="3" fill="#0F766E"/>
+    <circle cx="25" cy="58" r="3" fill="#0F766E"/>
+    <circle cx="39" cy="58" r="3" fill="#0F766E"/>
+  </g>
+  <!-- Toy Ball -->
+  <circle cx="350" cy="245" r="34" fill="#16A34A"/>
+  <path d="M326 226C338 238 345 252 342 276" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M372 222C360 236 356 254 362 274" stroke="#CCFBF1" stroke-width="4" stroke-linecap="round"/>
+</svg>

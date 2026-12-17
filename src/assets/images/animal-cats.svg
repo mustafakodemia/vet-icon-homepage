@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="g-cats" x1="0" y1="0" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="280" fill="url(#g-cats)"/>
+  <circle cx="75" cy="65" r="85" fill="#99F6E4" opacity="0.16"/>
+  <circle cx="295" cy="220" r="80" fill="#042F2E" opacity="0.22"/>
+  <!-- Stylized Cat Silhouette -->
+  <g transform="translate(105 46)">
+    <path d="M40 36L60 72C68 68 92 68 100 72L120 36C124 29 134 32 134 40V106C134 137 110 160 80 160C50 160 26 137 26 106V40C26 32 36 29 40 36Z" fill="#F0FDFA"/>
+    <circle cx="60" cy="102" r="7" fill="#0B4642"/>
+    <circle cx="100" cy="102" r="7" fill="#0B4642"/>
+    <path d="M74 118H86L80 125L74 118Z" fill="#0D9488"/>
+    <path d="M16 106H40M16 118H40M120 106H144M120 118H144" stroke="#99F6E4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

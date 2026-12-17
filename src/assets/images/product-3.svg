@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none">
+  <rect width="400" height="320" rx="20" fill="#F0FDFA"/>
+  <circle cx="310" cy="245" r="64" fill="#CCFBF1" opacity="0.7"/>
+  <!-- Stethoscope & Diagnostic Kit -->
+  <path d="M148 76V138C148 168 172 192 202 192C232 192 256 168 256 138V76" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M202 192V226C202 246 218 262 238 262C258 262 272 246 272 228" stroke="#0D9488" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="272" cy="218" r="22" fill="#FFFFFF" stroke="#0F766E" stroke-width="6"/>
+  <circle cx="272" cy="218" r="8" fill="#16A34A"/>
+  <circle cx="148" cy="72" r="9" fill="#0B4642"/>
+  <circle cx="256" cy="72" r="9" fill="#0B4642"/>
+</svg>

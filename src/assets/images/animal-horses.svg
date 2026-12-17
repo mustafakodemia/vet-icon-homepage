@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="g-horses" x1="0" y1="0" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B4642"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="280" fill="url(#g-horses)"/>
+  <circle cx="80" cy="70" r="82" fill="#22C55E" opacity="0.14"/>
+  <!-- Stylized Horse Profile -->
+  <g transform="translate(100 44)">
+    <path d="M44 166C44 126 54 96 66 74L58 40L78 52C92 44 108 42 124 46L146 84C152 94 146 108 134 112L108 118C100 120 94 128 94 138V166H44Z" fill="#F0FDFA"/>
+    <path d="M46 58C36 80 34 106 38 134" stroke="#99F6E4" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="104" cy="72" r="5.5" fill="#0B4642"/>
+  </g>
+</svg>

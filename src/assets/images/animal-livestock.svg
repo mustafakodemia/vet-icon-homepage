@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" fill="none">
+  <defs>
+    <linearGradient id="g-live" x1="0" y1="0" x2="360" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E5C56"/>
+      <stop offset="100%" stop-color="#042F2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="280" fill="url(#g-live)"/>
+  <circle cx="80" cy="210" r="85" fill="#14B8A6" opacity="0.16"/>
+  <!-- Stylized Livestock Emblem -->
+  <g transform="translate(92 52)">
+    <path d="M24 36C24 22 36 14 48 22L60 32C76 26 100 26 116 32L128 22C140 14 152 22 152 36C152 48 144 58 136 62V104C136 130 115 150 88 150C61 150 40 130 40 104V62C32 58 24 48 24 36Z" fill="#CCFBF1"/>
+    <ellipse cx="88" cy="118" rx="34" ry="22" fill="#99F6E4"/>
+    <circle cx="74" cy="118" r="5" fill="#0B4642"/>
+    <circle cx="102" cy="118" r="5" fill="#0B4642"/>
+    <circle cx="64" cy="76" r="6" fill="#0B4642"/>
+    <circle cx="112" cy="76" r="6" fill="#0B4642"/>
+  </g>
+</svg>
